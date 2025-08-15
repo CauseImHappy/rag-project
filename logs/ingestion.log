@@ -1,0 +1,13 @@
+2025-08-15 16:42:07,656 - __main__ - INFO - Logging is configured and ready.
+2025-08-15 17:03:50,955 - __main__ - INFO - Fetched 0 entries from https://feeds.bbci.co.uk/news/rss.xml
+2025-08-15 17:09:38,385 - __main__ - INFO - Fetched 0 entries from https://www.scmp.com/rss
+2025-08-15 17:12:31,476 - __main__ - INFO - Fetched 0 entries from https://www.scmp.com/rss
+2025-08-15 17:14:53,172 - __main__ - ERROR - Failed to parse feed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+2025-08-15 17:29:21,476 - __main__ - ERROR - Failed to parse feed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>
+2025-08-15 17:33:33,147 - __main__ - ERROR - Failed to parse feed: <unknown>:2:6054: not well-formed (invalid token)
+2025-08-15 17:36:35,480 - __main__ - INFO - Fetched 36 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-15 17:36:35,481 - __main__ - INFO - Title: What do Alaskans make of the geopolitical circus arriving in their city?
+2025-08-15 17:36:35,481 - __main__ - INFO - Title: Data centres to be expanded across UK as concerns over their energy use grow
+2025-08-15 17:36:35,481 - __main__ - INFO - Title: Afghan whose details were in UK data breach at risk from Taliban if deported, son tells BBC
+2025-08-15 17:36:35,481 - __main__ - INFO - Title: Bowen: Netanyahu is presiding over a divided Israel - the fault lines are now chasms
+2025-08-15 17:36:35,481 - __main__ - INFO - Title: He found a bomb under a playground - and there were 176 more
