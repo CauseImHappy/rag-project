@@ -11,3 +11,65 @@
 2025-08-15 17:36:35,481 - __main__ - INFO - Title: Afghan whose details were in UK data breach at risk from Taliban if deported, son tells BBC
 2025-08-15 17:36:35,481 - __main__ - INFO - Title: Bowen: Netanyahu is presiding over a divided Israel - the fault lines are now chasms
 2025-08-15 17:36:35,481 - __main__ - INFO - Title: He found a bomb under a playground - and there were 176 more
+2025-08-18 13:46:40,595 - __main__ - INFO - Fetched 32 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-18 13:46:40,596 - __main__ - INFO - Title: Analysis: Talks could prove more vital for Ukraine's future than Trump-Putin summit
+2025-08-18 13:46:40,596 - __main__ - INFO - Title: First group of Gaza children to be brought to UK 'in coming weeks'
+2025-08-18 13:46:40,596 - __main__ - INFO - Title: Huge crowds gather in Israel calling for hostage deal and end to Gaza war
+2025-08-18 13:46:40,596 - __main__ - INFO - Title: 'Skibidi' and 'tradwife' among words added to Cambridge Dictionary
+2025-08-18 13:46:40,596 - __main__ - INFO - Title: 'I'm such a feminist, but Bond has to be a guy,' says Dame Helen Mirren
+2025-08-18 13:47:40,217 - __main__ - ERROR - Failed to parse feed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>
+2025-08-18 13:48:43,624 - __main__ - ERROR - Failed to parse feed: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2025-08-18 13:49:35,579 - __main__ - INFO - Fetched 10 entries from https://feeds.npr.org/1001/rss.xml
+2025-08-18 13:49:35,579 - __main__ - INFO - Title: Pakistan defends flood response after over 270 people killed in northwestern district
+2025-08-18 13:49:35,579 - __main__ - INFO - Title: Bolivia's presidential vote goes to runoff between centrist and right-wing candidates
+2025-08-18 13:49:35,579 - __main__ - INFO - Title: Terence Stamp, '60s British film legend and star of 'Superman,' dies at 87
+2025-08-18 13:49:35,579 - __main__ - INFO - Title: National Guard says members patrolling D.C. 'may be armed'
+2025-08-18 13:49:35,579 - __main__ - INFO - Title: Air Canada suspends restart plans after union defies return to work order
+2025-08-18 13:51:26,446 - __main__ - INFO - Fetched 19 entries from https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+2025-08-18 13:51:26,446 - __main__ - INFO - Title: Zelensky Brings Backup to the White House as Trump Aligns More Closely With Putin
+2025-08-18 13:51:26,446 - __main__ - INFO - Title: Trump Officials Hint at Possible Concessions by Putin
+2025-08-18 13:51:26,446 - __main__ - INFO - Title: Zelensky Calls for ‘Lasting’ Peace in Ukraine Ahead of Trump Meeting
+2025-08-18 13:51:26,446 - __main__ - INFO - Title: Trump’s Selective Stance on Justice: Redemption for Some, Scorn for Others
+2025-08-18 13:51:26,446 - __main__ - INFO - Title: Pence Welcomes Trump’s D.C. Deployment of the National Guard
+2025-08-18 13:54:09,139 - __main__ - ERROR - Failed to parse feed: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2025-08-18 13:57:08,516 - __main__ - ERROR - Failed to parse feed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>
+2025-08-18 14:07:53,644 - __main__ - ERROR - Failed to fetch feed URL https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)')))
+2025-08-18 14:15:08,268 - __main__ - ERROR - Failed to parse feed: <unknown>:2:6054: not well-formed (invalid token)
+2025-08-18 16:11:47,155 - __main__ - ERROR - Failed to parse feed: <unknown>:2:6054: not well-formed (invalid token)
+2025-08-18 16:12:49,524 - __main__ - ERROR - Failed to parse feed: <unknown>:2:6054: not well-formed (invalid token)
+2025-08-18 16:13:44,374 - __main__ - INFO - Fetched 31 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-18 16:13:44,374 - __main__ - INFO - Title: Washington talks could prove more vital for Ukraine's future than Trump-Putin summit
+2025-08-18 16:13:44,374 - __main__ - INFO - Title: First group of Gaza children to be brought to UK 'in coming weeks'
+2025-08-18 16:13:44,374 - __main__ - INFO - Title: 'Skibidi' and 'tradwife' among words added to Cambridge Dictionary
+2025-08-18 16:13:44,374 - __main__ - INFO - Title: 'I'm such a feminist, but Bond has to be a guy,' says Dame Helen Mirren
+2025-08-18 16:13:44,374 - __main__ - INFO - Title: The Green Party is at a crossroads. Is it time they get angry?
+2025-08-18 16:14:22,364 - __main__ - INFO - Fetched 31 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-18 16:14:22,364 - __main__ - INFO - Title: Washington talks could prove more vital for Ukraine's future than Trump-Putin summit
+2025-08-18 16:14:22,364 - __main__ - INFO - Title: First group of Gaza children to be brought to UK 'in coming weeks'
+2025-08-18 16:14:22,364 - __main__ - INFO - Title: 'Skibidi' and 'tradwife' among words added to Cambridge Dictionary
+2025-08-18 16:14:22,364 - __main__ - INFO - Title: 'I'm such a feminist, but Bond has to be a guy,' says Dame Helen Mirren
+2025-08-18 16:14:22,364 - __main__ - INFO - Title: The Green Party is at a crossroads. Is it time they get angry?
+2025-08-18 16:14:51,445 - __main__ - INFO - Fetched 31 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-18 16:14:51,452 - __main__ - INFO - Title: Washington talks could prove more vital for Ukraine's future than Trump-Putin summit
+2025-08-18 16:14:51,453 - __main__ - INFO - Title: First group of Gaza children to be brought to UK 'in coming weeks'
+2025-08-18 16:14:51,453 - __main__ - INFO - Title: 'Skibidi' and 'tradwife' among words added to Cambridge Dictionary
+2025-08-18 16:14:51,453 - __main__ - INFO - Title: 'I'm such a feminist, but Bond has to be a guy,' says Dame Helen Mirren
+2025-08-18 16:14:51,454 - __main__ - INFO - Title: The Green Party is at a crossroads. Is it time they get angry?
+2025-08-18 16:15:30,971 - __main__ - INFO - Fetched 31 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-18 16:15:30,971 - __main__ - INFO - Title: Washington talks could prove more vital for Ukraine's future than Trump-Putin summit
+2025-08-18 16:15:30,971 - __main__ - INFO - Title: First group of Gaza children to be brought to UK 'in coming weeks'
+2025-08-18 16:15:30,972 - __main__ - INFO - Title: 'Skibidi' and 'tradwife' among words added to Cambridge Dictionary
+2025-08-18 16:15:30,972 - __main__ - INFO - Title: 'I'm such a feminist, but Bond has to be a guy,' says Dame Helen Mirren
+2025-08-18 16:15:30,972 - __main__ - INFO - Title: The Green Party is at a crossroads. Is it time they get angry?
+2025-08-22 17:11:30,351 - __main__ - INFO - Fetched 33 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-22 17:11:30,352 - __main__ - INFO - Title: Proposed Ukraine land concessions are Putin's trap, EU's top diplomat tells BBC
+2025-08-22 17:11:30,352 - __main__ - INFO - Title: The race for the two miles-a-second super weapons that Putin says turn targets to dust
+2025-08-22 17:11:30,352 - __main__ - INFO - Title: Crackdown on child benefit claims from abroad after £17m saved
+2025-08-22 17:11:30,352 - __main__ - INFO - Title: Erik Menendez denied parole three decades after killing his parents
+2025-08-22 17:11:30,352 - __main__ - INFO - Title: Baby food firms told to cut sugar and stop promoting snacks for under-ones
+2025-08-22 17:14:06,747 - __main__ - INFO - Fetched 33 entries from http://feeds.bbci.co.uk/news/rss.xml
+2025-08-22 17:14:06,748 - __main__ - INFO - Title: Proposed Ukraine land concessions are Putin's trap, EU's top diplomat tells BBC
+2025-08-22 17:14:06,748 - __main__ - INFO - Title: The race for the two miles-a-second super weapons that Putin says turn targets to dust
+2025-08-22 17:14:06,748 - __main__ - INFO - Title: Crackdown on child benefit claims from abroad after £17m saved
+2025-08-22 17:14:06,748 - __main__ - INFO - Title: Erik Menendez denied parole three decades after killing his parents
+2025-08-22 17:14:06,748 - __main__ - INFO - Title: Baby food firms told to cut sugar and stop promoting snacks for under-ones
