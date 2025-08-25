@@ -1,6 +1,7 @@
 import unittest
-from src.ingestion import process_feed
-from validation import validate_article
+from ingestion import process_feed
+from validation import validate_article, filter_and_validate_chunks
+
 import os
 
 class TestIngestionIntegration(unittest.TestCase):

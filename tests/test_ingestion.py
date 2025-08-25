@@ -4,6 +4,8 @@ import logging
 import logging.config
 import yaml
 
+from validation import validate_article, filter_and_validate_chunks
+
 logging.config.fileConfig('config/logging.conf') 
 logger = logging.getLogger(__name__)
 

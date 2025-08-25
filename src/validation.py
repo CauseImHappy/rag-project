@@ -47,3 +47,11 @@ def filter_and_validate_chunks(chunks, tokenizer, min_tokens=50):
         valid_chunks.append(chunk)
     return valid_chunks
 
+def validate_article(article):
+    # Simple example validation
+    required_fields = ['title', 'published', 'content']
+    for field in required_fields:
+        if field not in article or not article[field]:
+            return False
+    return True
+
