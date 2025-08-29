@@ -2,7 +2,7 @@ import requests
 import feedparser
 import logging
 from newspaper import Article
-from src.validation import filter_and_validate_chunks, IngestionStats, validate_article
+from .validation import filter_and_validate_chunks, IngestionStats, validate_article
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(

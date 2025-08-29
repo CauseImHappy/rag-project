@@ -6,3 +6,5 @@ pytest
 tiktoken
 langchain 
 PyYAML
+spacy
+nltk
